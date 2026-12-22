@@ -13,6 +13,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/harshgurav/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/harshgurav/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshgurav/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/harshgurav/LeetCode/tree/master/0152-maximum-product-subarray) |
@@ -34,6 +35,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harshgurav/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/harshgurav/LeetCode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/harshgurav/LeetCode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/harshgurav/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/harshgurav/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/harshgurav/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/harshgurav/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -110,6 +112,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harshgurav/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/harshgurav/LeetCode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/harshgurav/LeetCode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/harshgurav/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/harshgurav/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/harshgurav/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/harshgurav/LeetCode/tree/master/0189-rotate-array) |
@@ -123,4 +126,12 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/harshgurav/LeetCode/tree/master/0229-majority-element-ii) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harshgurav/LeetCode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harshgurav/LeetCode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
